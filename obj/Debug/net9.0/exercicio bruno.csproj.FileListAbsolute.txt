@@ -1,0 +1,14 @@
+C:\Users\ra59018370886\Desktop\exercicio bruno\bin\Debug\net9.0\exercicio bruno.exe
+C:\Users\ra59018370886\Desktop\exercicio bruno\bin\Debug\net9.0\exercicio bruno.deps.json
+C:\Users\ra59018370886\Desktop\exercicio bruno\bin\Debug\net9.0\exercicio bruno.runtimeconfig.json
+C:\Users\ra59018370886\Desktop\exercicio bruno\bin\Debug\net9.0\exercicio bruno.dll
+C:\Users\ra59018370886\Desktop\exercicio bruno\bin\Debug\net9.0\exercicio bruno.pdb
+C:\Users\ra59018370886\Desktop\exercicio bruno\obj\Debug\net9.0\exercicio bruno.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ra59018370886\Desktop\exercicio bruno\obj\Debug\net9.0\exercicio bruno.AssemblyInfoInputs.cache
+C:\Users\ra59018370886\Desktop\exercicio bruno\obj\Debug\net9.0\exercicio bruno.AssemblyInfo.cs
+C:\Users\ra59018370886\Desktop\exercicio bruno\obj\Debug\net9.0\exercicio bruno.csproj.CoreCompileInputs.cache
+C:\Users\ra59018370886\Desktop\exercicio bruno\obj\Debug\net9.0\exercicio bruno.dll
+C:\Users\ra59018370886\Desktop\exercicio bruno\obj\Debug\net9.0\refint\exercicio bruno.dll
+C:\Users\ra59018370886\Desktop\exercicio bruno\obj\Debug\net9.0\exercicio bruno.pdb
+C:\Users\ra59018370886\Desktop\exercicio bruno\obj\Debug\net9.0\exercicio bruno.genruntimeconfig.cache
+C:\Users\ra59018370886\Desktop\exercicio bruno\obj\Debug\net9.0\ref\exercicio bruno.dll

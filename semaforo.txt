@@ -1,0 +1,17 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Semáforo");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite a cor do semáforo (Verde, Vermelho, Amarelo): ");
+        string cor = Console.ReadLine().ToLower();
+
+        bool podeAtravessar = cor == "verde";
+
+        Console.WriteLine($"Pode atravessar? {podeAtravessar}");
+    }
+}

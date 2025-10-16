@@ -1,0 +1,20 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Verificar Abastecimento");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite a capacidade do tanque (em litros): ");
+        double capacidade = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a quantidade atual de combustível (em litros): ");
+        double atual = double.Parse(Console.ReadLine());
+
+        bool precisaReabastecer = atual <= capacidade / 4;
+
+        Console.WriteLine($"Carro precisa ser reabastecido? {precisaReabastecer}");
+    }
+}

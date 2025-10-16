@@ -1,0 +1,27 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Venda de Açaí com Desconto");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Quantidade de açaí pequeno: ");
+        int pequeno = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Quantidade de açaí médio: ");
+        int medio = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Quantidade de açaí grande: ");
+        int grande = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite o desconto em porcentagem: ");
+        double desconto = double.Parse(Console.ReadLine());
+
+        double total = (pequeno * 13.50) + (medio * 15.00) + (grande * 17.50);
+        total -= total * (desconto / 100);
+
+        Console.WriteLine($"Total à pagar é R$ {total}");
+    }
+}

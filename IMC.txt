@@ -1,0 +1,22 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Verificar IMC");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite sua altura (em metros): ");
+        double altura = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite seu peso (em kg): ");
+        double peso = double.Parse(Console.ReadLine());
+
+        double imc = peso / (altura * altura);
+        bool acimaDoPeso = imc > 25;
+
+        Console.WriteLine($"Seu IMC é {imc}");
+        Console.WriteLine($"Está acima do peso ideal? {acimaDoPeso}");
+    }
+}

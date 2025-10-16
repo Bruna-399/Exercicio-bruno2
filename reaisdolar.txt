@@ -1,0 +1,17 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Converter de Reais para Dólar");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite o valor em reais: ");
+        double reais = double.Parse(Console.ReadLine());
+
+        double dolar = reais / 5.16;
+
+        Console.WriteLine(dolar);
+    }
+}

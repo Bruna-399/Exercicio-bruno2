@@ -1,0 +1,17 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("FRIENDS");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Qual é o personagem de Friends que trabalha com TI?");
+        string resposta = Console.ReadLine();
+
+        bool correta = resposta.ToLower() == "chandler";
+
+        Console.WriteLine($"Resposta correta: {correta}");
+    }
+}

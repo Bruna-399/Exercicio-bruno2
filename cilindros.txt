@@ -1,0 +1,35 @@
+
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Volume de Cilindro");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite o diâmetro do primeiro cilindro: ");
+        double d1 = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a altura do primeiro cilindro: ");
+        double h1 = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite o diâmetro do segundo cilindro: ");
+        double d2 = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a altura do segundo cilindro: ");
+        double h2 = double.Parse(Console.ReadLine());
+
+        double r1 = d1 / 2;
+        double r2 = d2 / 2;
+
+        double v1 = Math.PI * r1 * r1 * h1;
+        double v2 = Math.PI * r2 * r2 * h2;
+
+        bool podeTransferir = v1 <= v2;
+
+        Console.WriteLine($"O primeiro cilindro tem volume de {v1}");
+        Console.WriteLine($"O segundo cilindro tem volume de {v2}");
+        Console.WriteLine($"É possível transferir o primeiro para o segundo? {podeTransferir}");
+    }
+}

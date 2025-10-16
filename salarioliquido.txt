@@ -1,0 +1,23 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Salário Liquido");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite o salário base: ");
+        double salarioBase = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite o bônus mensal (em porcentagem): ");
+        double bonus = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite o total de descontos (em reais): ");
+        double descontos = double.Parse(Console.ReadLine());
+
+        double salarioLiquido = (salarioBase + (salarioBase * bonus / 100)) - descontos;
+
+        Console.WriteLine($"Seu salário líquido é de R$ {salarioLiquido}");
+    }
+}

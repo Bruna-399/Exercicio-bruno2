@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "exercicio bruno/1.0.0": {
+        "runtime": {
+          "exercicio bruno.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "exercicio bruno/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

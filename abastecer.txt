@@ -1,0 +1,33 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Calcular Paradas para Abastecer");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite a capacidade do tanque (litros): ");
+        int capacidade = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite o consumo do veículo (km/l): ");
+        int consumo = int.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a distância da viagem (km): ");
+        int distancia = int.Parse(Console.ReadLine());
+
+        int autonomia = capacidade * consumo;
+        int paradas = distancia / autonomia;
+
+        if (distancia % autonomia == 0)
+        {
+            paradas += 1;
+        }
+        else
+        {
+            paradas += 1;
+        }
+
+        Console.WriteLine($"Você precisará fazer {paradas} paradas para abastecer.");
+    }
+}

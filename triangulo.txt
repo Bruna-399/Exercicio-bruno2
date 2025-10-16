@@ -1,0 +1,31 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Comparar Áreas de retângulo");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite a base do primeiro retângulo: ");
+        double b1 = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a altura do primeiro retângulo: ");
+        double h1 = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a base do segundo retângulo: ");
+        double b2 = double.Parse(Console.ReadLine());
+
+        Console.WriteLine("Digite a altura do segundo retângulo: ");
+        double h2 = double.Parse(Console.ReadLine());
+
+        double area1 = b1 * h1;
+        double area2 = b2 * h2;
+
+        bool iguais = area1 == area2;
+
+        Console.WriteLine($"O primeiro retângulo possui área {area1}.");
+        Console.WriteLine($"O segundo retângulo possui área {area2}.");
+        Console.WriteLine($"Eles são iguais? {iguais}");
+    }
+}

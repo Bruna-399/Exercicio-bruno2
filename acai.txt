@@ -1,0 +1,17 @@
+namespace estudocsharp;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Venda de Açaí (Tamanho Único)");
+        Console.WriteLine("===================");
+
+        Console.WriteLine("Digite a quantidade de açaís: ");
+        int qtd = int.Parse(Console.ReadLine());
+
+        double total = qtd * 13.50;
+
+        Console.WriteLine($"Total à pagar é R$ {total}");
+    }
+}
